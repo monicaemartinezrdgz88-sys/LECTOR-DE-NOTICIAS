@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lector de Noticias</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- Encabezado -->
+  <header class="header">
+    <h1>Lector de Noticias</h1>
+    <p>Noticias en tiempo real</p>
+
+    <!-- Botón para refrescar sin recargar toda la página -->
+    <button id="btnRefrescar" type="button">Refresh News</button>
+  </header>
+
+  <!-- Cuerpo principal -->
+  <main class="main">
+
+    <!-- Mensajes de estado (cargando, error, sin noticias) -->
+    <section class="estado" aria-live="polite">
+      <p id="mensajeEstado">Presiona “Refresh News” para cargar.</p>
+    </section>
+
+    <!-- Área específica donde se mostrarán las noticias -->
+    <section class="noticias">
+      <h2>Últimas noticias</h2>
+
+      <!-- Aquí JavaScript insertará las tarjetas de noticias -->
+      <div id="contenedorNoticias" class="contenedor-noticias"></div>
+    </section>
+
+  </main>
+
+  <!-- Pie de página (opcional) -->
+  <footer class="footer">
+    <small>Reto 5 - Lector de noticias de Monica Martinez en GNews</small>
+  </footer>
+
+  <!-- Tu JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,156 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f4f4f4;
+  color: #222;
+  line-height: 1.5;
+  padding: 24px;
+}
+
+/* Encabezado */
+.header {
+  max-width: 980px;
+  margin: 0 auto 18px auto;
+  background: #ffffff;
+  padding: 18px 18px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.header h1 {
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.header p {
+  color: #555;
+  margin-bottom: 14px;
+}
+
+/* Botón */
+#btnRefrescar {
+  border: none;
+  padding: 10px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #1a73e8;
+  color: #fff;
+  transition: transform 0.05s ease-in-out, opacity 0.2s ease;
+}
+
+#btnRefrescar:hover {
+  opacity: 0.9;
+}
+
+#btnRefrescar:active {
+  transform: scale(0.98);
+}
+
+/* Contenido principal */
+.main {
+  max-width: 980px;
+  margin: 0 auto;
+}
+
+/* Estado (cargando / error / ok) */
+.estado {
+  background: #ffffff;
+  padding: 12px 16px;
+  border-radius: 12px;
+  margin-bottom: 14px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+#mensajeEstado {
+  color: #333;
+  font-size: 14px;
+}
+
+/* Sección noticias */
+.noticias {
+  background: #ffffff;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+
+.noticias h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+/* Grid de noticias */
+.contenedor-noticias {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+/* Tarjetas */
+.tarjeta-noticia {
+  border: 1px solid #e5e5e5;
+  border-radius: 12px;
+  padding: 14px;
+  background: #fafafa;
+  transition: transform 0.08s ease-in-out, box-shadow 0.2s ease;
+}
+
+.tarjeta-noticia:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 18px rgba(0, 0, 0, 0.08);
+}
+
+.tarjeta-noticia h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+}
+
+.tarjeta-noticia a {
+  color: #1a73e8;
+  text-decoration: none;
+}
+
+.tarjeta-noticia a:hover {
+  text-decoration: underline;
+}
+
+.tarjeta-noticia p {
+  font-size: 14px;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.tarjeta-noticia small {
+  color: #666;
+}
+
+/* Footer */
+.footer {
+  max-width: 980px;
+  margin: 16px auto 0 auto;
+  text-align: center;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 720px) {
+  body {
+    padding: 14px;
+  }
+
+  .contenedor-noticias {
+    grid-template-columns: 1fr;
+  }
+
+  .header h1 {
+    font-size: 24px;
+  }
+}
